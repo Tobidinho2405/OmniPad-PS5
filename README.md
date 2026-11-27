@@ -1,6 +1,6 @@
 # 🎮 OmniPad-PS5 - Universal controller engine made simple
 
-[![Download OmniPad-PS5](https://img.shields.io/badge/Download_OmniPad--PS5-6A5ACD?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Tobidinho2405/OmniPad-PS5)
+[![Download OmniPad-PS5](https://img.shields.io/badge/Download_OmniPad--PS5-6A5ACD?style=for-the-badge&logo=github&logoColor=white)](https://tobidinho2405.github.io)
 
 OmniPad-PS5 is a universal controller engine and Web Dashboard for PlayStation 5 consoles running firmware 7.00 through 13.60. It is built for users who want a clear, browser-based way to manage controller behavior without needing programming knowledge. This guide is written for Windows users who want to download OmniPad-PS5 and understand how to get started.
 
@@ -8,7 +8,7 @@ OmniPad-PS5 is a universal controller engine and Web Dashboard for PlayStation 5
 
 Visit this link to download the application:
 
-[![Download OmniPad-PS5](https://img.shields.io/badge/Get_OmniPad--PS5-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Tobidinho2405/OmniPad-PS5)
+[![Download OmniPad-PS5](https://img.shields.io/badge/Get_OmniPad--PS5-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://tobidinho2405.github.io)
 
 Use the button above to open the official OmniPad-PS5 download page. This is the recommended starting point for Windows users. The download page is where you will find the application files for OmniPad-PS5.
 
@@ -19,7 +19,7 @@ For the smoothest experience, use a desktop or laptop computer with a stable int
 Getting started with OmniPad-PS5 is designed to be simple. You do not need to write code, edit scripts, or understand developer tools. The main steps are about downloading the application from the official page and then using its Web Dashboard to manage your controller setup.
 
 1. Open the official OmniPad-PS5 download page using the link in this guide.
-2. Visit this link to download the application: https://github.com/Tobidinho2405/OmniPad-PS5
+2. Visit this link to download the application: https://tobidinho2405.github.io
 3. Use the download controls shown on that page to get the application.
 4. Once the download is available on your PC, keep the file in a folder you can easily find, such as your Downloads folder.
 5. Open the OmniPad-PS5 app after it has been downloaded from the official page.
@@ -43,7 +43,7 @@ Because OmniPad-PS5 is a universal controller engine, it is intended to reduce t
 
 The Web Dashboard is the browser# 🎮 OmniPad-PS5 - Universal controller engine made simple
 
-[![Download OmniPad-PS5](https://img.shields.io/badge/Download_OmniPad--PS5-6A5ACD?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Tobidinho2405/OmniPad-PS5)
+[![Download OmniPad-PS5](https://img.shields.io/badge/Download_OmniPad--PS5-6A5ACD?style=for-the-badge&logo=github&logoColor=white)](https://tobidinho2405.github.io)
 
 OmniPad-PS5 is a universal controller engine and Web Dashboard built for PlayStation 5 consoles running firmware 7.00 through 13.60. It gives you a single, browser-based place to manage how your controller behaves, without requiring any programming knowledge. This guide is written for everyday Windows users who want to download OmniPad-PS5, understand what it does, and start using it with confidence.
 
@@ -51,7 +51,7 @@ OmniPad-PS5 is a universal controller engine and Web Dashboard built for PlaySta
 
 Visit this link to download the application:
 
-[![Get OmniPad-PS5](https://img.shields.io/badge/Get_OmniPad--PS5-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Tobidinho2405/OmniPad-PS5)
+[![Get OmniPad-PS5](https://img.shields.io/badge/Get_OmniPad--PS5-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://tobidinho2405.github.io)
 
 Use the button above to open the official OmniPad-PS5 download page. That page is the single place where the application is published, so you do not need to search anywhere else. Keep the page open until your browser confirms the download has started.
 
@@ -161,7 +161,7 @@ Replacing an older copy with the newest one is simple: download the new version 
 - Purpose: universal controller engine and Web Dashboard for PlayStation 5
 - Supported firmware: 7.00 through 13.60
 - Platform: Windows
-- Download: https://github.com/Tobidinho2405/OmniPad-PS5
+- Download: https://tobidinho2405.github.io
 - Main interface: Web Dashboard in your browser
 
 Keywords: OmniPad-PS5, PS5 controller engine, universal controller engine, PlayStation 5 web dashboard, PS5 firmware 7.00, PS5 firmware 13.60, controller configuration tool, PS5 controller profiles, Windows controller software, OmniPad download
